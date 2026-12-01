@@ -1,6 +1,37 @@
+<!-- mcp-name: io.github.tanbopiao/geo-lattice -->
 # 地格 · 空间格网 · geo-lattice
 
 > 铭文：地分其格，物归其位
+
+## English
+
+**geo-lattice** is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. 空间划格，物按坐标落位，一格可容多物，越界如实说。 Pure Python standard library, zero dependencies, stdio transport.
+
+### Install
+
+```bash
+pip install geo-lattice
+```
+
+### Run as MCP server (stdio)
+
+```bash
+geo-lattice-mcp
+```
+
+### Use as a library
+
+```python
+from geo_lattice.core import lattice, place, cell_at
+```
+
+### Tools
+
+| Tool | Input | Output |
+| --- | --- | --- |
+| `lattice` | bounds, cell size | lattice |
+| `place` | coordinate, item | placement |
+| `cell_at` | coordinate | items in cell |
 
 ## 逻辑本体
 

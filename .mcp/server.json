@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/geo-lattice",
+  "title": "地格 空间格网",
+  "description": "Spatial lattice MCP: partition space into cells, place and query items by coordinate. Pure stdlib.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/geo-lattice",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "geo-lattice",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/geo-lattice",
+    "source": "github"
+  }
+}

@@ -1,9 +1,36 @@
-[project]
-name = "geo_lattice"
-version = "0.1.0"
-description = "地格 · 空间格网（地分其格，物归其位）"
-requires-python = ">=3.9"
-
 [build-system]
-requires = ["setuptools"]
+requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
+
+[project]
+name = "geo-lattice"
+version = "0.1.0"
+description = "Spatial lattice MCP: partition space into cells, place and query items by coordinate. Pure stdlib."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "元极恒一 (tanbopiao)" }]
+keywords = ["mcp", "yuanshu", "daotong", "stdlib"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/tanbopiao/geo-lattice"
+Repository = "https://github.com/tanbopiao/geo-lattice"
+
+[project.scripts]
+geo-lattice-mcp = "geo_lattice.mcp:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["geo_lattice"]
