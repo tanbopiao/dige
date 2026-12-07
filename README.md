@@ -1,28 +1,28 @@
-<!-- mcp-name: io.github.tanbopiao/geo-lattice -->
-# 地格 · 空间格网 · geo-lattice
+<!-- mcp-name: io.github.tanbopiao/dige -->
+# 地格 · 空间格网 · dige
 
 > 铭文：地分其格，物归其位
 
 ## English
 
-**geo-lattice** is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. 空间划格，物按坐标落位，一格可容多物，越界如实说。 Pure Python standard library, zero dependencies, stdio transport.
+**dige** is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. 空间划格，物按坐标落位，一格可容多物，越界如实说。 Pure Python standard library, zero dependencies, stdio transport.
 
 ### Install
 
 ```bash
-pip install geo-lattice
+pip install dige
 ```
 
 ### Run as MCP server (stdio)
 
 ```bash
-geo-lattice-mcp
+dige-mcp
 ```
 
 ### Use as a library
 
 ```python
-from geo_lattice.core import lattice, place, cell_at
+from dige.core import lattice, place, cell_at
 ```
 
 ### Tools

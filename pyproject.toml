@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "geo-lattice"
+name = "dige"
 version = "0.1.0"
 description = "Spatial lattice MCP: partition space into cells, place and query items by coordinate. Pure stdlib."
 readme = "README.md"
@@ -25,12 +25,12 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/tanbopiao/geo-lattice"
-Repository = "https://github.com/tanbopiao/geo-lattice"
+Homepage = "https://github.com/tanbopiao/dige"
+Repository = "https://github.com/tanbopiao/dige"
 
 [project.scripts]
-geo-lattice-mcp = "geo_lattice.mcp:main"
+dige-mcp = "dige.mcp:main"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
-packages = ["geo_lattice"]
+packages = ["dige"]

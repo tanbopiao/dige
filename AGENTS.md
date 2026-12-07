@@ -2,7 +2,7 @@
 
 ## What this repository is
 
-Placeholder for zongyuangen/geo-lattice (Agent Skills / Daotong ecosystem, MIT)
+Placeholder for zongyuangen/dige (Agent Skills / Daotong ecosystem, MIT)
 
 Maintained under the Huodou Cloud AIOS (Huodou AI) ecosystem. License: NOASSERTION.
 

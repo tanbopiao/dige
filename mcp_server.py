@@ -7,7 +7,7 @@ _pkg = Path(__file__).resolve().parent.name
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src" / _pkg))
 from core import DISPATCH, TOOLS_META
 
-SERVER_INFO = {"name": "geo-lattice", "version": "0.1.0"}
+SERVER_INFO = {"name": "dige", "version": "0.1.0"}
 
 
 def _reply(req_id, result):

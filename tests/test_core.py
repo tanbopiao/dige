@@ -1,4 +1,4 @@
-from geo_lattice.core import lattice, place, cell_at
+from dige.core import lattice, place, cell_at
 
 
 def test_place_and_query():
