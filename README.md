@@ -52,6 +52,12 @@ from dige.core import lattice, place, cell_at
 - `place`
 - `cell_at`
 
+
+<!-- STAR:START -->
+---
+💡 如果这个工具对你有用，欢迎给仓库点个 ⭐，让更多开发者找到它。
+<!-- STAR:END -->
+
 <!-- PORTAL:START (auto portal links, do not remove) -->
 
 ---
